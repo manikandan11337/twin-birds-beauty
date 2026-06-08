@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+:root {
+  --background: #08050a;
+  --foreground: #ffffff;
+  --gold: #d4af37;
+  --purple: #2d0a45;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background:
+    radial-gradient(circle at top right, rgba(212,175,55,.12), transparent 35%),
+    radial-gradient(circle at bottom left, rgba(128,0,128,.12), transparent 35%),
+    #08050a;
+  color: white;
+  overflow-x: hidden;
+}
