@@ -58,9 +58,7 @@ export default function Hero() {
               leading-tight
             "
           >
-            Twin Birds
-            <br />
-            Beauty Parlour
+            Twin Birds Beauty Parlour
           </h1>
 
           <p
@@ -71,7 +69,7 @@ export default function Hero() {
               max-w-xl
             "
           >
-            Bridal Makeup • Mehendi • Hair Styling • Beauty Care
+            Bridal Makeup • Mehendi • Hair Styling • Aari Work
 
             Premium beauty services in Neyveli designed to
             make every bride look unforgettable.
