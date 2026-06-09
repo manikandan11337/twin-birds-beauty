@@ -8,7 +8,7 @@ export default function Hero() {
     <section className="relative h-screen overflow-hidden">
 
       <Image
-        src="/images/hero.jpg"
+        src="/hero.jpg"
         alt="Twin Birds Bridal Makeup"
         fill
         priority

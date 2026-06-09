@@ -6,12 +6,12 @@ import { useState } from "react";
 import { X } from "lucide-react";
 
 const galleryImages = [
-  { src: "/images/bridal1.jpg", title: "Bridal Makeup" },
-  { src: "/images/bridal2.jpg", title: "Wedding Look" },
-  { src: "/images/bridal4.jpg", title: "Premium Bridal Look" },
-  { src: "/images/mehendi.jpg", title: "Mehendi Art" },
-  { src: "/images/hair.jpg", title: "Hair Styling" },
-  { src: "/images/aariwork.jpg", title: "Aari Work Collection" },
+  { src: "/bridal1.jpg", title: "Bridal Makeup" },
+  { src: "/bridal2.jpg", title: "Wedding Look" },
+  { src: "/bridal4.jpg", title: "Premium Bridal Look" },
+  { src: "/mehendi.jpg", title: "Mehendi Art" },
+  { src: "/hair.jpg", title: "Hair Styling" },
+  { src: "/aariwork.jpg", title: "Aari Work Collection" },
 ];
 
 export default function Gallery() {
